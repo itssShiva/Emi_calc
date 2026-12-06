@@ -1,9 +1,9 @@
 import { useState } from "react";
 
 function App() {
-  const [amount, setAmount] = useState(500000);
-  const [rate, setRate] = useState(10);
-  const [tenure, setTenure] = useState(5);
+  const [amount, setAmount] = useState(0);
+  const [rate, setRate] = useState(0);
+  const [tenure, setTenure] = useState(0);
   const [unit, setUnit] = useState("years");
 
   const [emi, setEmi] = useState(0);
