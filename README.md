@@ -20,4 +20,4 @@ A simple and clean Loan EMI Calculator built with React and styled using Tailwin
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/loan-emi-calculator.git
+https://github.com/itssShiva/Emi_calc
